@@ -1,0 +1,16 @@
+package com.example.unit;
+
+public class Calculator {
+
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int divide(int a, int b) {
+        // try {
+            return a / b;
+        // } catch (Exception e) {
+        //     return 0;
+        // }
+    }
+}
